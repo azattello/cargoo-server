@@ -1,0 +1,5 @@
+{
+    "serverPort" : 3001,
+    "dbUrl": "mongodb+srv://azatabdykalli_db_user:c0cUy2zcEhOixSo1@cargoo.hc308gg.mongodb.net/?appName=cargoo",
+    "secretKey" : "mern-secret-key"
+}
